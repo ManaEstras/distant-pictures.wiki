@@ -168,6 +168,12 @@ I was connecting it inverted at first.
   `lcd.clear();`
 `}`
 
+## Part D. Timer
+
+**a. Make a short video showing how your timer works, and what happens when time is up!**
+
+**b. Post a link to the completed lab report to the class Slack.**
+
 ## Part E. Tone
 
 **a. How would you change the code to make the song play twice as fast?**
