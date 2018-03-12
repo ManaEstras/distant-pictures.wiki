@@ -152,6 +152,22 @@ I was connecting it inverted at first.
 
 **e. Include a copy of your FSR thumb wrestling code in your lab write-up**
 
+`void setup() {`
+  `lcd.begin(16, 2);`
+  `lcd.print("wrestling!");`
+`lcd.display();`
+`}`
+
+`void loop() {`
+  `sensorValue1 = analogRead(analogInPin1);`
+  `sensorValue2 = analogRead(analogInPin2);`
+`if(sensorValue1 >sensorValue2) lcd.print("1 is winning");`
+`else lcd.print("2 is winning");`
+  `lcd.display();`
+  `delay(500);`
+  `lcd.clear();`
+`}`
+
 ## Part E. Tone
 
 **a. How would you change the code to make the song play twice as fast?**
