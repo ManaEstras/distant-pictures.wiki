@@ -137,21 +137,18 @@ I was connecting it inverted at first.
 
 **d. Include a copy of your Lowly Multimeter code in your lab write-up.**
 
-void setup() {
-  // set up the LCD's number of columns and rows:
-  lcd.begin(16, 2);
-  // Print a message to the LCD.
-  lcd.print("hello, world!");
-}
+`void setup() {`
+  `lcd.begin(16, 2);`
+  `lcd.print("hello, world!");`
+`}`
 
-void loop() {
-  // Turn on the display:
-  sensorValue = analogRead(analogInPin);
-  lcd.print(sensorValue);
-  lcd.display();
-  delay(500);
-  lcd.clear();
-}
+`void loop() {`
+  `sensorValue = analogRead(analogInPin);`
+  `lcd.print(sensorValue);`
+  `lcd.display();`
+  `delay(500);`
+  `lcd.clear();`
+`}`
 
 **e. Include a copy of your FSR thumb wrestling code in your lab write-up**
 
