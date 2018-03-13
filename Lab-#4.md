@@ -178,6 +178,8 @@ I was connecting it inverted at first.
 
 **a. How would you change the code to make the song play twice as fast?**
 
+`int pauseBetweenNotes = noteDuration * 1.50;`
+
 **b. What song is playing?**
 
-
+Star Wars Theme
